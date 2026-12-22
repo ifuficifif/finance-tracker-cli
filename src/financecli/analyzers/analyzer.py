@@ -44,6 +44,7 @@ class FinanceTracker:
 
     @classmethod
     def from_json(cls, path: Path ) -> "FinanceTracker":
+        """Создаёт трекер из JSON-файла."""
         file_path = Path(path).expanduser().resolve()
         content = file_path.read_text(encoding='utf-8')
         if not content.strip():
@@ -55,6 +56,7 @@ class FinanceTracker:
 
     @classmethod
     def from_csv(cls, path: Path) -> "FinanceTracker":
+        """Создаёт трекер из CSV-файла."""
         file_path = Path(path).expanduser().resolve()
         with file_path.open(mode='r', encoding='utf-8', newline='') as f:
             data = csv.DictReader(f)
