@@ -157,8 +157,6 @@ python main.py -i data/input.json -v
 ```bash
 pip install -r requirements.txt
 pytest tests/ -v
-# или без pytest:
-python -m unittest discover tests -v
 ```
 
 На момент отчёта: **23 passed**, покрытие **96%**.
