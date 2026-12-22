@@ -10,10 +10,10 @@
     tests/  data/  examples/
 
 ## Запуск (Python 3.10+, из корня проекта)
-    python main.py -i data/transactions.json --mode process --category продукты
-    python main.py -i data/transactions.json --mode analyze --min-amount 2000
-    python main.py -i data/transactions.json --mode stats --start 2026-11-01 --end 2026-11-30
-    python main.py -i data/transactions.json -v
+    python main.py -i data/input.json --mode process --category продукты
+    python main.py -i data/input.json --mode analyze --min-amount 2000
+    python main.py -i data/input.json --mode stats --start 2026-11-01 --end 2026-11-30
+    python main.py -i data/input.json -v
 
 ## Входной файл (.json или .csv с теми же полями)
     [{"amount": 3500.0, "category": "продукты", "date": "2026-11-10", "type": "expense"}]
