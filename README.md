@@ -73,7 +73,7 @@ finance-cli/
 Нужен Python 3.10+.
 
 ```bash
-git clone https://github.com/ifuficif/finance-tracker-cli.git
+git clone https://github.com/ifuficifif/finance-tracker-cli.git
 cd finance-tracker-cli
 pip install -r requirements.txt
 ```
@@ -198,5 +198,5 @@ python profiling.py
 ## Автор
 
 - **Итоговый проект ИКМ, 1 семестр.**
-- **Репозиторий:** https://github.com/ifuficif/finance-tracker-cli
+- **Репозиторий:** https://github.com/ifuficifif/finance-tracker-cli
 - **Автор:** Герасимов Вадим, группа ИТ-1
